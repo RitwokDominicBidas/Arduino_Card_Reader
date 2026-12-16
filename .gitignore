@@ -1,0 +1,15 @@
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Local student and attendance records contain personal information.
+students.csv
+students_backup_before_email.csv
+attendance_log.csv
+
+# Local environment files may contain email credentials.
+.env
+.env.*
+!.env.example
